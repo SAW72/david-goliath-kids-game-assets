@@ -507,7 +507,7 @@
           slingDrag=null;
         } else {
           slingHint.textContent=`Nice shot! ${slingNeeded-slingHits} more! 💪`;
-          setTimeout(buildSling,650);
+          later(buildSling,650);
         }
       }
       slingDrag={
@@ -533,7 +533,7 @@
           launched=true;
           flyToGoliath();
           if(e && e.cancelable) e.preventDefault();
-          setTimeout(scoreHit, 460);
+          later(scoreHit, 460);
         }
       };
     }
